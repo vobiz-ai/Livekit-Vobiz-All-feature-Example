@@ -148,5 +148,3 @@ The number must be in E.164 format, starting with `+`. For inbound calls, route 
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
